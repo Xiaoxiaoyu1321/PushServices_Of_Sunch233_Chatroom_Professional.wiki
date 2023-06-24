@@ -1,1 +1,1 @@
-abc
+这是Sunch 233 聊天室 Professional 使用的推送程序，现已开源。
